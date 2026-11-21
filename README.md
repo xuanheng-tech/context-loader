@@ -1,5 +1,7 @@
 # Context Loader
 
+> **Maintenance freeze (2026-11-21):** Active feature development on `context-loader` is frozen following the November 2026 agent toolchain ROI audit. The existing `v1.4.0` release remains available as-is, and no new features or routine workflow integrations are planned.
+
 Context Loader renders deterministic, bounded context for one local Git working tree.
 The default CLI output remains Markdown; a stable JSON interface is also available for machine
 callers. The tool reads repository state and a fixed set of root files without fetching, executing
