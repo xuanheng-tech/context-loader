@@ -239,8 +239,6 @@ def _run_git(
             )
             returncode = proc.returncode
         _check_git_deadline(deadline)
-    except ContextLoaderError:
-        raise
     except (OSError, subprocess.TimeoutExpired) as exc:
         raise ContextLoaderError("unable to read repository Git state") from exc
 

@@ -6,6 +6,10 @@ dates.
 
 ## Unreleased
 
+## 1.4.1 - 2026-12-03
+
+- Let Git state collection propagate its own errors directly. OS errors and subprocess timeouts still use the existing CLI diagnostic.
+
 ## 1.4.0 - 2026-11-20
 
 - Enforce worktree-root containment (`is_relative_to`) across `--format json` and
